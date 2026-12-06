@@ -1,0 +1,50 @@
+newmtl Body
+Ka 0.08 0.10 0.14
+Kd 0.08 0.34 0.82
+Ks 0.85 0.85 0.9
+Ns 110
+d 1.0
+illum 2
+
+newmtl Glass
+Ka 0.02 0.04 0.07
+Kd 0.025 0.07 0.12
+Ks 0.9 0.95 1.0
+Ns 180
+d 1.0
+illum 2
+
+newmtl Trim
+Ka 0.03 0.03 0.04
+Kd 0.035 0.045 0.06
+Ks 0.5 0.5 0.55
+Ns 70
+illum 2
+
+newmtl Rubber
+Ka 0.01 0.01 0.01
+Kd 0.018 0.022 0.03
+Ks 0.12 0.12 0.12
+Ns 18
+illum 2
+
+newmtl Metal
+Ka 0.15 0.16 0.18
+Kd 0.48 0.55 0.65
+Ks 0.95 0.95 0.95
+Ns 180
+illum 2
+
+newmtl Lamp
+Ka 0.5 0.45 0.25
+Kd 1.0 0.82 0.42
+Ks 0.8 0.8 0.8
+Ns 90
+illum 2
+
+newmtl Tail
+Ka 0.35 0.02 0.02
+Kd 0.9 0.035 0.045
+Ks 0.6 0.3 0.3
+Ns 70
+illum 2
