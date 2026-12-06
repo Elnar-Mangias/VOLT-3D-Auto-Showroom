@@ -69,7 +69,7 @@ export default function App() {
     const manager = new THREE.LoadingManager()
     manager.onError = () => setError('Не удалось загрузить 3D-модель. Проверьте файлы в public/models/car.')
     const mtlLoader = new MTLLoader(manager)
-    mtlLoader.load('/models/car/sportscar.mtl', (materials) => {
+    mtlLoader.load('${import.meta.env.BASE_URL}models/car/sportscar.mtl', (materials) => {
       materials.preload()
       const objLoader = new OBJLoader(manager)
       objLoader.setMaterials(materials)
